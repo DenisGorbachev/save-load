@@ -770,7 +770,7 @@ workspace = true
 clap = { version = "4.0", optional = true, features = ["derive"] }
 csv = { version = "1.0", optional = true }
 derive_more = { version = "2.0", features = ["full"] }
-quick-xml = { version = "0.39", optional = true, features = ["serialize"] }
+quick-xml = { version = "0.42.0", optional = true, features = ["serialize"] }
 ron = { version = "0.12.0", optional = true }
 serde = { version = "1.0", features = ["derive"] }
 serde-jsonlines = { version = "0.7", optional = true }
@@ -779,6 +779,9 @@ serde_json = { version = "1.0", optional = true }
 serde_yaml = { version = "0.9", optional = true }
 strum = { version = "0.27", features = ["derive"] }
 toml = { version = "0.9", optional = true }
+
+[features]
+quick-xml = ["dep:quick-xml"]
 ```
 
 ### src/lib.rs
