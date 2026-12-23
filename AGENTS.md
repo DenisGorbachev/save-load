@@ -779,9 +779,6 @@ serde_json = { version = "1.0", optional = true }
 serde_yaml = { version = "0.9", optional = true }
 strum = { version = "0.27", features = ["derive"] }
 toml = { version = "0.9", optional = true }
-
-[features]
-quick-xml = ["dep:quick-xml"]
 ```
 
 ### src/lib.rs
